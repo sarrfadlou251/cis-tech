@@ -467,7 +467,7 @@ const PRODUCTS = [
     id: 18,
     name: "Mini Ventilateur",
     price: 5000,
-    category: "accessoire",
+    category: "ventilos",
     image: "Images/mini ventillo.png",
  
     // ─────────────────────────────────────────────────────────
@@ -580,7 +580,7 @@ const PRODUCTS = [
     "id": 27,
     "name": "Set Complet Magic Keyboard, Souris & Apple Pencil",
     "price": 50000,
-    "category": "accessoire",
+    "category": "ipad",
     "image": "Images/clavier noir.png",
     "variants": [
       { "label": "Noir",        "image": "Images/clavier noir.png", "color": "#111111" },
