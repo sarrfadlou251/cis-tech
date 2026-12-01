@@ -21,7 +21,7 @@ const COLLECTIONS = [
   { name: "Lampe selfie", category: "led", image: "Images/led verticale.png" },
   { name: "Accessoires", category: "accessoire", image: "Images/ventouse tel.jpg" },
   { name: "Coques", category: "coque", image: "Images/coque porche.jpeg" },
-  { name: "Accessoires Ipad", category: "ipad", image: "Images/clavier noir.png" },
+  { name: "Accessoires Ipad", category: "ipads", image: "Images/clavier noir.png" },
   { name: "Ventilos Portatifs", category: "ventilos", image: "Images/mini ventillo.png" }
 ];
 
@@ -580,7 +580,7 @@ const PRODUCTS = [
     "id": 27,
     "name": "Set Complet Magic Keyboard, Souris & Apple Pencil",
     "price": 50000,
-    "category": "ipad",
+    "category": "ipads",
     "image": "Images/clavier noir.png",
     "variants": [
       { "label": "Noir",        "image": "Images/clavier noir.png", "color": "#111111" },
