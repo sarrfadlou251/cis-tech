@@ -20,7 +20,9 @@ const COLLECTIONS = [
   { name: "Batterie externe et Chargeurs", category: "batterie externe et chargeurs", image: "Images/WhatsApp Image 2026-02-03 at 23.57.08.jpeg" },
   { name: "Lampe selfie", category: "led", image: "Images/led verticale.png" },
   { name: "Accessoires", category: "accessoire", image: "Images/ventouse tel.jpg" },
-  { name: "Coques", category: "coque", image: "Images/coque porche.jpeg" }
+  { name: "Coques", category: "coque", image: "Images/coque porche.jpeg" },
+  { name: "Accessoires Ipad", category: "ipad", image: "Images/clavier noir.png" },
+  { name: "Ventilos Portatifs", category: "ventilos", image: "Images/mini ventillo.png" }
 ];
 
 // ─────────────────────────────────────────
