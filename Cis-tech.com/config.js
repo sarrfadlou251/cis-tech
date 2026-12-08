@@ -23,7 +23,7 @@ const COLLECTIONS = [
   { name: "Coques", category: "coque", image: "Images/coque porche.jpeg" },
   { name: "Accessoires Ipad", category: "ipads", image: "Images/clavier noir.png" },
   { name: "Ventilos Portatifs", category: "ventilos", image: "Images/mini ventillo.png" },
-  { name: "Montres Conéctées", category: "montres", image: "Images/apple watch.png" },
+  { name: "Montres Connectées", category: "montres", image: "Images/apple watch.png" },
   { name: "Trépieds", category: "trepieds", image: "Images/trepieds 1m70.png" }
 ];
 
@@ -376,7 +376,7 @@ const PRODUCTS = [
 },
    {
     id: 14,
-    name: "Ventouse CIS-TECH",
+    name: "Ventouse Double Face",
     price: 1000,
     category: "accessoire",
     image: "Images/ventouse tel.jpg",   // image par défaut = première variante
