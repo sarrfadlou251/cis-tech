@@ -845,11 +845,11 @@ const PRODUCTS = [
   {
     id: 40,
     name: "Apple Pencil",
-    price: 8000,
+    price: 10000,
     category: "ipads",
-    image: "https://i.pinimg.com/736x/4f/1b/5c/4f1b5ccb8fa7df80906f823c9bc7929a.jpg",
+    image: "https://i.pinimg.com/736x/94/4a/59/944a59a46f0ee382dfc1173c5f7cd304.jpg",
     variants: [
-      { label: "Blanc", image: "https://i.pinimg.com/736x/4f/1b/5c/4f1b5ccb8fa7df80906f823c9bc7929a.jpg", color: "#f3f4f6" }
+      { label: "Blanc", image: "https://i.pinimg.com/736x/94/4a/59/944a59a46f0ee382dfc1173c5f7cd304.jpg", color: "#f3f4f6" }
     ],
     description: [
       "Gagnez en précision pour vos notes, schémas et dessins avec ce stylet tactile ergonomique.",
