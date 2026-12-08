@@ -508,9 +508,9 @@ const PRODUCTS = [
   },
   {
     id: 20,
-    name: "Trépied Portable & Stabilisateur",
+    name: "Trepieds Portable & Stabilisateur",
     price: 5000,
-    category: "accessoire",
+    category: "trepieds",
     image: "Images/trepied portable & stabilisateur.png",
     description: [
       "Trépied portable & stabilisateur universel.",
