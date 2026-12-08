@@ -864,7 +864,7 @@ const PRODUCTS = [
     id: 41,
     name: "Câble USB-C 240W Charge Rapide & Support",
     price: 6000,
-    category: "cables",
+    category: "batterie externe et chargeurs",
     image: "https://i.pinimg.com/1200x/43/f1/f1/43f1f1658e470f0dd4c10983989357bb.jpg",
     variants: [
       { label: "Noir", image: "https://i.pinimg.com/1200x/43/f1/f1/43f1f1658e470f0dd4c10983989357bb.jpg", color: "#1f2937" }
