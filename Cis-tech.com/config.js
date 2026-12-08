@@ -820,7 +820,64 @@ const PRODUCTS = [
   "Livraison Partout à Dakar."
 ]
   },
-  
+
+  {
+    id: 39,
+    name: "Mini Ventilateur Climatisé",
+    price: 8000,
+    category: "ventilos",
+    image: "https://i.pinimg.com/1200x/f9/4c/9a/f94c9a5547f2179e5037a034e644a8b6.jpg", // image par défaut = première variante
+   // variants: [
+     // { label: "Blanc", image: "Images/ventilateur k801 blanc.png", color: "#e5e7eb" },
+     // { label: "Gris / Violet", image: "Images/ventilateur k801 gris.png", color: "#5b21b6" },
+     // { label: "Rose / Rouge", image: "Images/ventilateur k801 rose.png", color: "#e11d48" }
+    //],
+    description: [
+      "Restez au frais partout avec ce mini ventilateur portable K-801 rechargeable et compact.",
+      "• Jusqu'à 100 vitesses réglables avec écran digital d'affichage de batterie",
+      "• Format nomade pratique avec dragonne et câble de recharge inclus",
+      "• Flux d'air puissant et silencieux au quotidien",
+      "• Design moderne et ergonomique",
+      //"• Disponible en 3 couleurs : Blanc, Gris / Violet et Rose / Rouge",
+      "Livraison Partout à Dakar."
+    ]
+  },
+  {
+    id: 40,
+    name: "Apple Pencil",
+    price: 8000,
+    category: "ipads",
+    image: "https://i.pinimg.com/736x/4f/1b/5c/4f1b5ccb8fa7df80906f823c9bc7929a.jpg",
+    variants: [
+      { label: "Blanc", image: "https://i.pinimg.com/736x/4f/1b/5c/4f1b5ccb8fa7df80906f823c9bc7929a.jpg", color: "#f3f4f6" }
+    ],
+    description: [
+      "Gagnez en précision pour vos notes, schémas et dessins avec ce stylet tactile ergonomique.",
+      "• Écriture fluide et réactive sur écran tactile",
+      "• Prise en main légère et confortable pour de longues sessions",
+      "• Idéal pour les études, le travail et la création numérique",
+      "• Livré avec son coffret de rangement",
+      "Livraison Partout à Dakar."
+    ]
+  },
+  {
+    id: 41,
+    name: "Câble USB-C 240W Charge Rapide & Support",
+    price: 6000,
+    category: "cables",
+    image: "https://i.pinimg.com/1200x/43/f1/f1/43f1f1658e470f0dd4c10983989357bb.jpg",
+    variants: [
+      { label: "Noir", image: "https://i.pinimg.com/1200x/43/f1/f1/43f1f1658e470f0dd4c10983989357bb.jpg", color: "#1f2937" }
+    ],
+    description: [
+      "Rechargez vos appareils à haute vitesse tout en gardant votre téléphone bien positionné grâce à ce câble USB-C 240W.",
+      "• Puissance de charge rapide jusqu'à 240W",
+      "• Support pliable intégré pratique pour regarder des vidéos ou travailler",
+      "• Câble tressé résistant et connecteurs durables",
+      "• Compatible smartphone, tablette et ordinateur portable USB-C",
+      "Livraison Partout à Dakar."
+    ]
+  },
   //
   // {
   //   id: 9,
