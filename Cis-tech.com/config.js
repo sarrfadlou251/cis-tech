@@ -22,7 +22,9 @@ const COLLECTIONS = [
   { name: "Accessoires", category: "accessoire", image: "Images/ventouse tel.jpg" },
   { name: "Coques", category: "coque", image: "Images/coque porche.jpeg" },
   { name: "Accessoires Ipad", category: "ipads", image: "Images/clavier noir.png" },
-  { name: "Ventilos Portatifs", category: "ventilos", image: "Images/mini ventillo.png" }
+  { name: "Ventilos Portatifs", category: "ventilos", image: "Images/mini ventillo.png" },
+  { name: "Montres Conéctées", category: "montres", image: "Images/apple watch.png" },
+  { name: "Trépieds", category: "trepieds", image: "Images/trepieds 1m70.png" }
 ];
 
 // ─────────────────────────────────────────
@@ -492,7 +494,7 @@ const PRODUCTS = [
     id: 19,
     name: "Trépied Téléphone 1700mm",
     price: 6000, // ← mets le prix ici
-    category: "accessoire",
+    category: "trepieds",
     image: "Images/trepieds 1m70.png", // ← mets le nom de ton image ici
     description: [
       "Trépied réglable jusqu'à 1700mm — idéal pour la photo & la vidéo.",
@@ -719,7 +721,7 @@ const PRODUCTS = [
     id: 34,
     name: "Trépieds avec led (1m70)",
     price: 7000, // ← mets le prix ici
-    category: "accessoire",
+    category: "trepieds",
     image: "Images/trepieds led.png", // ← mets le nom de ton image ici
     description: [
       "Trépied réglable jusqu'à 1700mm — idéal pour la photo & la vidéo.",
@@ -736,7 +738,7 @@ const PRODUCTS = [
     id: 35,
     name: "Apple Watch",
     price: 10000, // ← mets le prix ici
-    category: "accessoire",
+    category: "montres",
     image: "Images/apple watch.png", // ← mets le nom de ton image ici
     description: [
   "Montre connectée polyvalente — l'alliée idéale de ton quotidien & de tes séances de sport.",
