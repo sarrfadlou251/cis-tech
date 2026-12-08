@@ -259,7 +259,7 @@ const PRODUCTS = [
   id: 11,
   name: "Coque AirPods Pink Hearts",
   price: 2000,
-  category: "coque",
+  category: "accessoire",
   image: "Images/coque pink heart.jpeg",
 
   models: [
@@ -285,7 +285,7 @@ const PRODUCTS = [
   id: 12,
   name: "Coque AirPods Don't Touch My Pods",
   price: 2000,
-  category: "coque",
+  category: "accessoire",
   image: "Images/coque dont touch.jpeg",
   models: [
   //"AirPods 2",
@@ -310,7 +310,7 @@ const PRODUCTS = [
   id: 13,
   name: "Coque AirPods Basics",
   price: 1500,
-  category: "coque",
+  category: "accessoire",
 
   image: "https://i.pinimg.com/1200x/04/56/09/045609645ff8e98ea46e791342ad7085.jpg",
 
@@ -847,9 +847,9 @@ const PRODUCTS = [
     name: "Apple Pencil",
     price: 10000,
     category: "ipads",
-    image: "https://i.pinimg.com/736x/94/4a/59/944a59a46f0ee382dfc1173c5f7cd304.jpg",
+    image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkkMzOcHMS4RK3gU6dSkDFRhRtwK7zrH0B3sA7zpF9kj-ehg0GrnCA519RhGU",
     variants: [
-      { label: "Blanc", image: "https://i.pinimg.com/736x/94/4a/59/944a59a46f0ee382dfc1173c5f7cd304.jpg", color: "#f3f4f6" }
+      { label: "Blanc", image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkkMzOcHMS4RK3gU6dSkDFRhRtwK7zrH0B3sA7zpF9kj-ehg0GrnCA519RhGU", color: "#f3f4f6" }
     ],
     description: [
       "Gagnez en précision pour vos notes, schémas et dessins avec ce stylet tactile ergonomique.",
