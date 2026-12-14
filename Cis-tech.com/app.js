@@ -30,6 +30,9 @@ function hasPromo(p) {
 // Le prix d'origine reste dans le catalogue et le panier :
 // la remise est calculée à l'affichage.
 function getPrice(p) {
+  if (isPromoRunning() && p.category === 'airpods') {
+    return PROMO.airpodsPrice;
+  }
   return hasPromo(p)
     ? Math.round(p.price * (100 - PROMO.percent) / 100)
     : p.price;
@@ -37,9 +40,10 @@ function getPrice(p) {
 
 function priceHTML(p) {
   const now = `CFA${getPrice(p).toLocaleString('fr-FR')}`;
-  if (!hasPromo(p)) return now;
+  if (getPrice(p) >= p.price) return now;
   return `<span class="price-new">${now}</span>
     <s class="price-old">CFA${p.price.toLocaleString('fr-FR')}</s>`;
+  
 }
 
 function showPromoBanner() {
@@ -50,7 +54,7 @@ function showPromoBanner() {
     const banner = document.createElement('a');
     banner.href = 'produits.html';
     banner.className = 'promo-banner';
-    banner.innerHTML = `🎄 <strong>-${PROMO.percent}%</strong> sur tout le catalogue en décembre <span>(hors AirPods)</span>`;
+       banner.innerHTML = `🎄 Du 20 au 31 décembre : <strong>-${PROMO.percent}%</strong> et AirPods à <strong>5 000 F</strong>`;
     header.prepend(banner);
 
     // Décale la page de la hauteur du bandeau
@@ -65,7 +69,7 @@ function showPromoBanner() {
     heroSub.insertAdjacentHTML('beforebegin', `
       <div class="promo-hero">
         <strong>-${PROMO.percent}%</strong>
-        <p>${PROMO.label}<br>sur tout sauf les AirPods, jusqu'au 31</p>
+                <p>Du 20 au 31 décembre<br>Tous les AirPods à 5 000 F*<br><small>*hors AirPods Max</small></p>
       </div>`);
   }
 }
