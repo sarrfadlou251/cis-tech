@@ -1,4 +1,3 @@
-
 // ===== APP.JS — Fonctions partagées sur toutes les pages =====
 
 // Images par défaut
@@ -14,6 +13,61 @@ const DEFAULT_IMAGES = {
 function getImage(src, category) {
   if (src && src.trim() !== "") return src;
   return DEFAULT_IMAGES[category] || DEFAULT_IMAGES.collection;
+}
+
+// ===== PROMOTION =====
+function isPromoRunning() {
+  const today = new Date().toISOString().slice(0, 10); // heure de Dakar (UTC)
+  return PROMO.active && today >= PROMO.start && today <= PROMO.end;
+}
+
+function hasPromo(p) {
+  return isPromoRunning()
+    && !PROMO.excludedCategories.includes(p.category)
+    && !PROMO.excludedIds.includes(p.id);
+}
+
+// Le prix d'origine reste dans le catalogue et le panier :
+// la remise est calculée à l'affichage.
+function getPrice(p) {
+  return hasPromo(p)
+    ? Math.round(p.price * (100 - PROMO.percent) / 100)
+    : p.price;
+}
+
+function priceHTML(p) {
+  const now = `CFA${getPrice(p).toLocaleString('fr-FR')}`;
+  if (!hasPromo(p)) return now;
+  return `<span class="price-new">${now}</span>
+    <s class="price-old">CFA${p.price.toLocaleString('fr-FR')}</s>`;
+}
+
+function showPromoBanner() {
+  if (!isPromoRunning()) return;
+
+  const header = document.getElementById('header');
+  if (header) {
+    const banner = document.createElement('a');
+    banner.href = 'produits.html';
+    banner.className = 'promo-banner';
+    banner.innerHTML = `🎄 <strong>-${PROMO.percent}%</strong> sur tout le catalogue en décembre <span>(hors AirPods)</span>`;
+    header.prepend(banner);
+
+    // Décale la page de la hauteur du bandeau
+    const offset = () => document.body.style.paddingTop = `${banner.offsetHeight}px`;
+    offset();
+    window.addEventListener('resize', offset);
+    document.fonts?.ready.then(offset);
+  }
+
+  const heroSub = document.querySelector('.hero-sub');
+  if (heroSub) {
+    heroSub.insertAdjacentHTML('beforebegin', `
+      <div class="promo-hero">
+        <strong>-${PROMO.percent}%</strong>
+        <p>${PROMO.label}<br>sur tout sauf les AirPods, jusqu'au 31</p>
+      </div>`);
+  }
 }
 
 // ===== INIT HEADER =====
@@ -54,6 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  showPromoBanner();
   updateCartUI();
 });
 
@@ -170,7 +225,7 @@ function renderCartItems() {
           ` : ''}
 
           <p class="cart-item-price">
-            CFA${(item.price * item.qty).toLocaleString('fr-FR')}
+            CFA${(getPrice(item) * item.qty).toLocaleString('fr-FR')}
           </p>
 
           <div class="cart-item-qty">
@@ -200,7 +255,7 @@ function renderCartItems() {
   }).join('');
 
   const total = cart.reduce(
-    (s, x) => s + x.price * x.qty,
+    (s, x) => s + getPrice(x) * x.qty,
     0
   );
 
@@ -237,7 +292,7 @@ function commanderWhatsApp() {
   if (cart.length === 0) return;
 
   const total = cart.reduce(
-    (s, x) => s + x.price * x.qty,
+    (s, x) => s + getPrice(x) * x.qty,
     0
   );
 
@@ -256,8 +311,12 @@ function commanderWhatsApp() {
     }
 
     msg += `  Quantité : ${item.qty}\n`;
-    msg += `  Prix : CFA${(item.price * item.qty).toLocaleString('fr-FR')}\n\n`;
+    msg += `  Prix : CFA${(getPrice(item) * item.qty).toLocaleString('fr-FR')}\n\n`;
   });
+
+  if (cart.some(hasPromo)) {
+    msg += `${PROMO.label} : -${PROMO.percent}% (hors AirPods) incluse\n`;
+  }
 
   msg += `*TOTAL : CFA${total.toLocaleString('fr-FR')}*\n\n`;
   msg += "Merci de me confirmer la disponibilité et la livraison !";
@@ -294,6 +353,8 @@ function renderProductCards(list, containerId) {
           loading="lazy"
         />
 
+        ${hasPromo(p) ? `<span class="promo-badge">-${PROMO.percent}%</span>` : ''}
+
         <button
           class="add-to-cart-quick"
           onclick="event.stopPropagation(); addToCart(${p.id})"
@@ -311,7 +372,7 @@ function renderProductCards(list, containerId) {
         <p class="product-name">${p.name}</p>
 
         <p class="product-price">
-          CFA${p.price.toLocaleString('fr-FR')}
+          ${priceHTML(p)}
         </p>
 
       </div>
@@ -417,7 +478,7 @@ function openModal(id) {
     <h3>${p.name}</h3>
 
     <p class="modal-price">
-      CFA${p.price.toLocaleString('fr-FR')}
+      ${priceHTML(p)}
     </p>
 
     ${modelsHTML}
