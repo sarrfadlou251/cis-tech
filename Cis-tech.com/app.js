@@ -67,9 +67,12 @@ function showPromoBanner() {
   const heroSub = document.querySelector('.hero-sub');
   if (heroSub) {
     heroSub.insertAdjacentHTML('beforebegin', `
-      <div class="promo-hero">
-        <strong>-${PROMO.percent}%</strong>
-                <p>Du 20 au 31 décembre<br>Tous les AirPods à 5 000 F*<br</p>
+       <div class="promo-hero">
+        <p>
+          Promo du 20 au 31 décembre<br>
+          Tous les AirPods à 5 000 F (hors Max)<br>
+          -10 % sur tout le catalogue
+        </p>
       </div>`);
   }
 }
