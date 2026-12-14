@@ -18,7 +18,7 @@ const STORE_CONFIG = {
 // ─────────────────────────────────────────
 const PROMO = {
   active: true,
-  percent: 10,
+  percent: 15,
   airpodsPrice: 5000,
   start: "2026-12-10",
   end: "2026-12-31",
