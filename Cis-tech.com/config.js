@@ -12,6 +12,21 @@ const STORE_CONFIG = {
 };
 
 // ─────────────────────────────────────────
+// 🎄 PROMOTION TEMPORAIRE
+//    active: false  → coupe la promo immédiatement
+//    Elle s'arrête aussi toute seule après la date "end"
+// ─────────────────────────────────────────
+const PROMO = {
+  active: true,
+  percent: 10,
+  start: "2026-12-01",
+  end: "2026-12-31",
+  label: "Promo de décembre",
+  excludedCategories: ["airpods"],   // tous les écouteurs AirPods
+  excludedIds: [3]                   // AirPods Max (classé dans "casques")
+};
+
+// ─────────────────────────────────────────
 // 2. COLLECTIONS
 // ─────────────────────────────────────────
 const COLLECTIONS = [
@@ -369,7 +384,6 @@ const PRODUCTS = [
     "• Accès au port de charge",
     "• Grip antidérapant pour une meilleure prise en main",
     "• 7 couleurs disponibles au choix",
-    "• Prix : 1 500 FCFA",
     "Choisis ton modèle et ta couleur préférée !",
  //   "Livraison gratuite à Dakar"
   ]
@@ -563,7 +577,7 @@ const PRODUCTS = [
     ]
   },
   {
-    id: 26,
+    id: 42,
     name: "Chargeur iPhone USB-C",
     price: 5000,
     category: "batterie externe et chargeurs",
@@ -645,7 +659,7 @@ const PRODUCTS = [
     ]
   },
   {
-    id: 30,
+    id: 43,
     name: "Coque iPhone Be You — Argentée",
     price: 2000,
     category: "coque",
