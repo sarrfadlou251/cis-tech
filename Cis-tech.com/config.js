@@ -20,7 +20,7 @@ const PROMO = {
   active: true,
   percent: 10,
   airpodsPrice: 5000,
-  start: "2026-12-10",
+  start: "2026-12-20",
   end: "2026-12-31",
   label: "Promo de décembre",
   excludedCategories: ["airpods"],   // tous les écouteurs AirPods
