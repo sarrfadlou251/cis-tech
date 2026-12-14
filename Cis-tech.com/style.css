@@ -1315,3 +1315,8 @@ footer {
 }
 .price-new { color: #d6232a; margin-right: 6px; }
 .price-old { color: #888; font-size: .75em; font-weight: 500; }
+.promo-hero p {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+}
