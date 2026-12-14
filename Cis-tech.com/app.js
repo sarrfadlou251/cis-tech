@@ -70,7 +70,7 @@ function showPromoBanner() {
        <div class="promo-hero">
         <p>
           Promo du 20 au 31 décembre<br>
-          Tous les AirPods à 5 000 F (hors Max)<br>
+          Tous les AirPods à 5 000 F <br>
           -10 % sur tout le catalogue
         </p>
       </div>`);
