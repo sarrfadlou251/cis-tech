@@ -19,11 +19,12 @@ const STORE_CONFIG = {
 const PROMO = {
   active: true,
   percent: 10,
-  start: "2026-12-01",
+  airpodsPrice: 5000,
+  start: "2026-12-20",
   end: "2026-12-31",
   label: "Promo de décembre",
   excludedCategories: ["airpods"],   // tous les écouteurs AirPods
-  excludedIds: [3]                   // AirPods Max (classé dans "casques")
+  excludedIds: []                   // AirPods Max (classé dans "casques")
 };
 
 // ─────────────────────────────────────────
