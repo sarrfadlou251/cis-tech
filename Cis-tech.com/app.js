@@ -71,7 +71,7 @@ function showPromoBanner() {
         <p>
           Promo du 20 au 31 décembre :<br>
           • Tous les AirPods à 5 000 F <br>
-          • -10 % sur tout les autres articles
+          • -15 % sur tout les autres articles
         </p>
       </div>`);
   }
